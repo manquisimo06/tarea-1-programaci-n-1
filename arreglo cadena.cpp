@@ -12,5 +12,17 @@ main(){
 	saludo[2]='l';
 	saludo[3]='a';
 	cout<<"Array: "<<saludo<<endl;
+	
+	int codigo[3];
+	codigo[0]=1280;
+	codigo[1]=3800;
+	codigo[2]=12451280;
+	cout<<"Codigo: "<<codigo[0]<<codigo[1]<<codigo[2]<<endl;
+	
+	string paises[3];
+	paises[0]="Guatemala, ";
+	paises[1]="El Salvador, ";
+	paises[2]="Honduras";
+	cout<<"Paises: "<<paises[0]<<paises[1]<<paises[2]<<endl;
 	system("pause");
 }
